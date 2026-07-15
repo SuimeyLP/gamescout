@@ -1,0 +1,12 @@
+name: practica-programacion
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - sqlmodel==0.0.39
+      - selenium==4.46.0
+      - black==26.5.1
+      - flake8==7.3.0
+      - pytest==9.1.1
